@@ -27,8 +27,9 @@ return (<>
     <ambientLight />
     {/*dentro del mesh se dibuja la figura, que en este caso es un cubo (box)*/}
     <mesh ref={cubeRef} position={[0, 0, -5]}>
-        <boxGeometry args={[2, 2, 2]}/>
-        <meshStandardMaterial color='hotpink' />
+        {/* Cambiamos la funcion para que sea una esfera */}
+        <sphereGeometry args={[5, 32, 32]} />
+        <meshStandardMaterial color='#0400ff' />
     </mesh>
      
 
